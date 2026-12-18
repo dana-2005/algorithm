@@ -1,0 +1,37 @@
+Algorithm,Input Type,Size,Execution Time(ms),Comparisons
+Insertion Sort,Random,50,0.0691,719
+Merge Sort,Random,50,0.1433,214
+Quick Sort,Random,50,0.0886,307
+Insertion Sort,Random,100,0.2563,2554
+Merge Sort,Random,100,0.302,541
+Quick Sort,Random,100,0.1181,722
+Insertion Sort,Random,150,0.9431,5605
+Merge Sort,Random,150,0.4602,895
+Quick Sort,Random,150,0.2395,1111
+Insertion Sort,Sorted,50,0.0129,49
+Merge Sort,Sorted,50,0.0931,133
+Quick Sort,Sorted,50,0.0576,224
+Insertion Sort,Sorted,100,0.0155,99
+Merge Sort,Sorted,100,0.1998,316
+Quick Sort,Sorted,100,0.1182,543
+Insertion Sort,Sorted,150,0.0247,149
+Merge Sort,Sorted,150,0.3217,515
+Quick Sort,Sorted,150,0.1678,889
+Insertion Sort,Reverse,50,0.2073,1225
+Merge Sort,Reverse,50,0.1121,153
+Quick Sort,Reverse,50,0.0812,224
+Insertion Sort,Reverse,100,0.7019,4950
+Merge Sort,Reverse,100,0.2459,356
+Quick Sort,Reverse,100,0.1241,543
+Insertion Sort,Reverse,150,1.1208,11175
+Merge Sort,Reverse,150,0.4326,579
+Quick Sort,Reverse,150,0.1951,889
+Insertion Sort,Nearly Sorted,50,0.0253,146
+Merge Sort,Nearly Sorted,50,0.1186,174
+Quick Sort,Nearly Sorted,50,0.1044,237
+Insertion Sort,Nearly Sorted,100,0.0867,483
+Merge Sort,Nearly Sorted,100,0.2707,457
+Quick Sort,Nearly Sorted,100,0.129,569
+Insertion Sort,Nearly Sorted,150,0.2145,1402
+Merge Sort,Nearly Sorted,150,0.4021,810
+Quick Sort,Nearly Sorted,150,0.1837,934

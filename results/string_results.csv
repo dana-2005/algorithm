@@ -1,0 +1,17 @@
+Algorithm,Scenario,Text Size,Execution Time(ms),Comparisons
+Brute Force,Pattern at Start,300,0.08,300
+Horspool,Pattern at Start,300,0.0345,102
+Brute Force,Pattern at End,300,0.075,300
+Horspool,Pattern at End,300,0.0478,102
+Brute Force,Multiple Matches,300,0.0876,398
+Horspool,Multiple Matches,300,0.0818,200
+Brute Force,No Match,300,0.0745,298
+Horspool,No Match,300,0.0285,100
+Brute Force,Pattern at Start,500,0.128,500
+Horspool,Pattern at Start,500,0.0447,168
+Brute Force,Pattern at End,500,0.164,500
+Horspool,Pattern at End,500,0.0743,169
+Brute Force,Multiple Matches,500,0.2031,664
+Horspool,Multiple Matches,500,0.0831,332
+Brute Force,No Match,500,0.1636,498
+Horspool,No Match,500,0.0464,166
